@@ -1,0 +1,17 @@
+User-agent: *
+Disallow: /api/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /assets/uploads/
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /logout.php
+Disallow: /dashboard.php
+Disallow: /calendar.php
+Disallow: /profile.php
+Disallow: /exercises.php
+Disallow: /marketplace.php
+Disallow: /trainer.php
+Disallow: /admin.php
+Disallow: /exercise_video.php
+Sitemap: https://takt-plan.infinityfreeapp.com/sitemap.xml
